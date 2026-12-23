@@ -1,7 +1,7 @@
 # Site settings
-title: "AISF Trento"
-description: "Sito del Comitato Locale di Trento"
-url: "https://ai-sf.it/trento" # the base hostname & protocol for your site
+title: "AISF Perugia"
+description: "Sito del Comitato Locale di Perugia"
+url: "https://ai-sf.it/perugia" # the base hostname & protocol for your site
 destination: ../site/
 locale: "it"
 

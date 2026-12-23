@@ -1,616 +1,304 @@
 sections:
   - events:
-    - image: b&p_nov26.jpg
-      title: Beer & Physics
-      text: "Per il secondo Beer&Physics del semestre, preparatevi ad un viaggio ad altissima energia alla scoperta dell’universo invisibile! 🌌
-
-              👥 prof. Dimiccoli e dott. Giordano
-
-              📆 10 novembre
-              ⏰ 20:30
-              📍Tetley’s Pub"
-      linktxt: 
-      # todo: "n"
-      date: "2026-11-10"
-    - image: latex26.jpg
-      title: Corso Latex 2026
-      text: "Anche quest’anno AISF Trento offre il corso base di Latex!
-
-              👩‍💻 Dalle relazioni di laboratorio alla tesi di laurea e gli articoli scientifici, Latex è il software di videoscrittura per eccellenza tra i fisici.
-
-              📚In queste lezioni imparerai:
-              1. struttura e impostazione di un testo;
-              2. ambienti matematici;
-              3. figure e tabelle;
-              4. nozioni utili per la stesura delle relazioni.
-
-              Gli incontri si terranno:
-              📍a Mesiano, aula T4
-              📆 11-18-25 novembre e 2 dicembre
-              ⏰ 13:30-15:30"
-      linktxt: 
-      # todo: "n"
-      date: "2026-11-11"
-    - image: b&p_ott26.jpg
-      title: Beer & Physics
-      text: "Per il primo Beer & Physics del semstre, preparatevi per un viaggio nel lato oscuro della fisica alla scoperta dell'antimateria! 
-              👥 Con alcuni membri del gruppo di antimateria del Dipartimento di Fisica 
-              🗓 mercoledì 7 ottobre
-              🕒 ore 21:00
-              📍 Tetley's Pub"
-      linktxt: 
-      # todo: "n"
-      date: "2026-10-07"
-    - image: viaggio26.jpg
-      title: Viaggio scientifico
-      text: "L'Associazione Spettro di Povo organizza in collaborazione con AISF Trento tre giornate alla scoperta della scienza e della cultura a Roma e Frascati da Giovedì 15 a Sabato 17 Ottobre 2026!
-            Tutti i dettagli sono nel modulo di iscrizione (link in bio). Affrettatevi, le iscrizioni chiudono il 2 ottobre!
-            Il viaggio scientifico si inserisce nel contesto del semestre scientifico organizzato da Spettro di Povo e AISF Trento, finanziato dalla Provincia Autonoma di Trento tramite le politiche giovanili."
-      linktxt: 
-      # todo: "n"
-      date: "2026-10-15"
-    - image: 1semestre26.jpg
-      title: Semestre scientifico
-      text: "Inauguriamo il progetto ''Semestre scientifico''.
-            Organizzato da Spettro di Povo e AISF Trento, finanziato dalla Provincia Autonoma di Trento tramite le politiche giovanili include una serie di eventi per tutti i gusti.
-            - 2 Beer&Physics
-            - Viaggio culturale a Frascati con momenti di formazione (con il supporto finanziario di Opera Universitaria e Università di Trento)
-            - 1 conferenza divulgativa in città
-            - Conferenza sui nobel della fisica"
-      linktxt: 
-      # todo: "n"
-      date: "2026-09-25"
-    - image: caccia26.jpg
-      title: Caccia al tesoro 2026
-      text: "⚡️ Proseguiamo il nuovo anno con un evento per le matricole!
-
-            🧭 Partecipando alla caccia al tesoro, avrete la possibilità sia di scoprire gli spazi dell'università, sia di conoscere meglio i vostri nuovi compagni e le vostre nuove compagne di corso, ma anche di vincere dei premi speciali.
-
-            🗓 Martedì 22 Settembre
-            🕒 Ore 17:30
-            📍 Ingresso edificio Mesiano
-
-            Vi aspettiamo!"
-      linktxt: 
-      # todo: "n"
-      date: "2026-09-22"
-    - image: passeggiaisf26.jpg
-      title: PasseggiAISF 2026
-      text: "🔆 Avete voglia di passare una giornata in compagnia? Unitevi a PasseggiAISF!
-
-            🏕 Faremo una breve camminata fino ad un punto ristoro, dove prepareremo un pranzo a base di formaggio, salsicce, e polenta ma anche con opzioni vegane.
-
-            🗓 Domenica 20 settembre
-            📍 Pra' Marquart, poco prima del rifugio Maranza
-
-            ↪️ Partenza alle 10:15 da Borino raggiungibile con il Bus 5
-            ↩️ Ritorno alle 15:50, per prendere il bus delle 17:02"
-      linktxt: 
-      # todo: "n"
-      date: "2026-09-20"
-    - image: derivate26.jpg
-      title: Derivate alla deriva 2026
-      text: "⚔️ Anche quest'anno torna Derivate alla Deriva, la sfida a colpi di derivate e quiz di AISF Trento! Riuscirai a reggere fino all'ultimo round?
-
-            🗓 19 Maggio
-            🕒 dalle 20:30
-            📍 Sala conferenze del Collegio Clesio
-            🎟 Partecipazione: 3€
-
-            📝 Per iscrivere la tua squadra e leggere il regolamento completo, visita il link https://forms.gle/KaraXrYxULZeP28D9
-            Vi aspettiamo!"
-      linktxt: 
-      # todo: "n"
-      date: "2026-05-19"
-    - image: B&P_apr26.jpg
-      title: Beer & Physics
-      text: "🍻 Per il prossimo Beer & Physics, preparatevi ad un viaggio alla scoperta della relatività, dalla teoria matematica alle simulazioni!
-            👥 Con il prof. Albino Perego e il dott. Paolo Meda
-
-            🗓 Martedì 21 aprile
-            🕒 ore 20:30
-            📍 La Bookique
-
-            ⚠️ Consumazione obbligatoria di 5€, a scelta tra birra, spritz e analcolici
-            💫 A presto!"
-      linktxt: 
-      # todo: "n"
-      date: "2026-04-21"
-    - image: B&P_mar26.jpg
-      title: Beer & Physics
-      text: "🧬 Ultimo evento AISF del mese: Beer&Physics con il prof. Luca Tubiana, il post-doc Davide Breoni e i dottorandi Guglielmo Grillo e Carolina Palombo. Ci parleranno di attività, topologia e materiali ispirati alla biologia!
-            🗓 Martedì 24 marzo
-            🕒 ore 21:00
-            📍 La Bookique
-            ⚠️ Consumazione obbligatoria di 5€, a scelta tra birra, spritz e analcolici
-               presto!"
-      linktxt: 
-      # todo: "n"
-      date: "2026-03-24"
-    - image: latex_adv_mar26.jpg
-      title: Corso avanzato Latex 2026
-      text: "👩🏻‍💻 Volete imparare trucchi utili per scrivere la vostra tesi in LaTeX? Allora vi aspettiamo alla lezione di LaTeX avanzato offerta da AISF Trento e Spettro di Povo!
-            🗓 Lunedì 16 Marzo
-            🕒 15:30 - 17:30
-            📍 Povo 1, aula A204"
-      linktxt: 
-      # todo: "n"
-      date: "2026-03-16"
-    - image: conf_mar26.jpg
-      title: Viaggio nella meccanica quantistica
-      text: "⚛️ Marzo è ricco di eventi AISF!
-            Vi aspettiamo alla nostra prossima conferenza intitolata ''Viaggio nella meccanica quantistica: dal mondo microscopico all'informazione'', tenuta dal prof. Franco Dalfovo e dalla dott.ssa Chiara Capecci
-
-            🗓 Giovedì 19 marzo
-            🕒 ore 20:30
-            📍 Sala Agorà, Casa Sociale di Povo"
-      linktxt: 
-      # todo: "n"
-      date: "2026-03-19"
-    - image: science_no_gender_mar26.jpg
-      title: Science has no gender
-      text: "Chi ha paura delle STEM?
-            In occasione della Giornata Internazionale della Donna, AISF Trento e Spettro di Povo organizzano un incontro formativo sull'ansia da STEM, in cui interverranno professori e ricercatori dell'Università di Trento, riportando dati ed esperienze personali, con focus su dinamiche di genere e bias relativi alla popolazione femminile.
-            Interverrano il prof. Massimiliano Rinaldi (delegato RuniPace dell'ateneo), la dott. Emma Franchino (ricercatrice in Scienze Cognitive presso il Dip. di Fisica) e la prof. Barbara Poggio (prorettrice alle politiche di equità e diversità dell’ateneo).
-            🗓 Martedì 10 marzo
-            🕒 ore 20:30
-            📍 Sala conferenze della Fondazione Caritro, via Calepina 1, Trento
-            Vi aspettiamo!"
-      linktxt: 
-      # todo: "n"
-      date: "2026-03-10"
-    - image: speed_dating_feb26.jpg
-      title: Phd Speed Dating
-      text: "💘 Vuoi informarti sui dottorati? Ti incuriosisce la ricerca al dipartimento di Fisica? Sei alla ricerca dell'amore (o di una tesi)?
-            Allora AISF Trento, Spettro di Povo e SPIE UniTn ti aspettano al PhD speed dating!
-            🗓 Giovedì 26 febbraio
-            🕑 17:00 - 19:00
-            📍 Atrio di Povo 2
-            👔 Ci sarà un aperitivo dove sarà possibile conoscere le aziende Leos, Ephos e ThinkQuantum
-            L'evento è parte del programma di TIQIT26."
-      linktxt: 
-      # todo: "n"
-      date: "2026-02-26"
-    - image: B&P_feb26.jpg
-      title: Beer & Physics 2026
-      text: "🍻 AISF Trento torna con il primo Beer & Physics del 2026!
-            ⚛️ Questa volta, ci faremo svelare dal prof. Lorenzo Pavesi i dettagli di un suo lavoro sui chip fotonici che sfruttano l'entanglement, e il prof. Valter Moretti ci aiuterà a capire la teoria che si nasconde dietro questi dispositivi.
-            🍽 L'evento è parte di TIQIT26, quindi è possibile partecipare al buffet che lo precede (a base di prodotti tipici trentini), prenotandosi al modulo che trovate al link in bio, al prezzo di 16€.
-            ❗️Poiché TIQIT è un evento internazionale, la conferenza si terrà in lingua inglese.
-            🗓 Giovedì 26 febbraio
-            🕑 Ore 20:30
-            📍 Locanda del Gatto Gordo
-            Vi aspettiamo numerosi!"
-      linktxt: 
-      # todo: "n"
-      date: "2026-02-26"
-    - image: 10mo_anniversario.jpg
-      title: 10 anni di AISF Trento
-      text: "AISF Trento compie 10 anni!
-            🎉 Per celebrare questo traguardo, abbiamo invitato dei membri storici del nostro comitato a passare una serata insieme, raccontarci com'è stata la loro esperienza in AISF e dirci cosa sono finiti a fare dopo aver concluso gli studi a Trento.
-            🗓 Venerdì 12 Dicembre
-            🕒 dalle 18.30
-            📍 Trento, sala Conferenze della Fondazione Caritro
-            🍕 A seguire, pizza tutti insieme!
-            Non mancate :)"
-      linktxt: 
-      # todo: "n"
-      date: "2025-12-12"
-    - image: nobel25.jpg
-      title: Nobel 2025
-      text: "💡 Volete saperne di più sul premio Nobel per la Fisica di quest'anno? I prof. Federica Mantegazzini e Gianluca Rastelli ci sveleranno i segreti dei circuiti quantistici! 
-            🗓 Mercoledì 3 Dicembre 
-            🕒 ore 17:30 
-            📍 Aula A206, Povo 1
-            Vi aspettiamo!"
-      linktxt: 
-      # todo: "n"
-      date: "2025-12-03"
-    - image: B&P_nov25.jpg
-      title: Beer & Physics 2025
-      text: "🍻 Torna il Beer&Physics! Per questo appuntamento il prof. Leonardo Ricci e il dr. Mauro Hueller ci porteranno alla scoperta del teorema fluttuazione-dissipazione.
-
-            🗓 Giovedì 13 Novembre
-            🕒 Ore 20:30
-            📍 La Bookique
-
-            A presto!"
-      linktxt: 
-      # todo: "n"
-      date: "2025-11-13"
-    - image: latex25.jpg
-      title: Corso Latex 2025
-      text: "Anche quest'anno AISF Trento offre il corso base di Latex!
-            👨‍💻 Dalle relazioni di laboratorio alla tesi di laurea e gli articoli scientifici, Latex è il software di videoscrittura per eccellenza tra i fisici.
-
-            📚 In queste lezioni imparerai:
-            1. struttura e impostazione di un testo;
-            2. ambienti matematici;
-            3. figure e tabelle;
-            4. nozioni utili per la stesura delle relazioni.
-
-            Gli incontri si terranno:
-            📍 a Povo1, aula A206,
-            🗓 ogni Lunedì dal 3 al 24 novembre,
-            🕖 dalle 15.30 alle 17.30.
-            Vi aspettiamo numerosi!"
-      linktxt: 
-      # todo: "n"
-      date: "2025-11-03"
-    - image: passeggiaisf25.jpg
-      title: PasseggiAISF 2025
-      text: "🔆 Avete voglia di passare una giornata in compagnia? Unitevi a PasseggiAISF!
-            🏕 Faremo una breve camminata fino ad un punto ristoro, dove prepareremo un pranzo a base di polenta, formaggio, salsicce, ma anche opzioni vegane.
-
-            🗓 Domenica 28 settembre
-            📍 Pra' Marquart, poco prima del rifugio Maranza
-
-            ↪️ Partenza alle 10:02 con bus 5 da Borino
-            ↩️ Ritorno alle 15:50, per prendere il bus delle 17:02"
-      linktxt: 
-      # todo: "n"
-      date: "2025-09-28" # anno-mese-giorno
-    - image: caccia25.jpg
-      title: Caccia al tesoro 2025
-      text: "⚡️Cominciamo il nuovo anno con un evento per le matricole!
-            🧭 Partecipando alla caccia al tesoro, avrete la possibilità sia di scoprire gli spazi dell'università, sia di conoscere meglio i vostri nuovi compagni di corso, ma anche di vincere dei premi speciali.
-
-            🗓 Lunedì 29 Settembre
-            🕒 Ore 15:30
-            📍 Atrio di Povo1
-
-            Vi aspettiamo!"
-      linktxt: 
-      # todo: "n"
-      date: "2025-09-29" # anno-mese-giorno
-    - image: spie25.jpg
-      title: Giornata della luce 2025
-      text: "🔆 AISF e SPIE tornano per un doppio appuntamento!
-            In occasione della Giornata Internazionale della Luce, Giovanni Donati, ricercatore presso Institute of Photonics, University of Strathclyde, UK, ed Emiliano Staffoli, dottorando di UniTn, ci accompagneranno in un viaggio tra intelligenza artificiale e fotonica, esplorando come luce e elettricità possano dare forma ai neuroni del futuro.
-
-            📅 14 maggio
-            🧑🏽‍🏫 ore 14:00 - seminario - aula A222, Povo1
-            🍻 ore 20:00 - Beer&Physics - La Bookique
-
-            Non mancate!"
-      linktxt: 
-      # todo: "n"
-      date: "2025-05-14" # anno-mese-giorno
-    - image: filosofia25.jpg
-      title: Scienza e filosofia 2025
-      text: "🏛 Dialogo tra scienza e filosofia, in collaborazione con @cisfa_tn
-
-            🗓 12 maggio
-            🕒 18:30
-            📍 Sala Rosmini della Fondazione Caritro
-
-            Vi aspettiamo!"
-      linktxt: 
-      # todo: "n"
-      date: "2025-05-12" # anno-mese-giorno
-
-    - image: derivate25.jpg
-      title: Derivate alla Deriva 2025
-      text: "Dopo il successo dell'anno scorso, torna la sfida a colpi di derivate e quiz di AISF Trento! Riuscirai a reggere fino all'ultimo round?
-
-            🗓 21 maggio
-            🕒 20:30
-            📍 Sala conferenze del Collegio Clesio
-            🎟 Partecipazione: 3€
-
-            📃 Per iscrivere la tua squadra e leggere il regolamento completo, inquadra il QR sulla locandina o vai al link qui sotto.
-
-            Vi aspettiamo!"
-      linktxt: 
-      link: https://forms.gle/uC4917C74bU8a6cv6
-      # todo: "n"
-      date: "2025-05-21" # anno-mese-giorno
-
-    - image: bondone25.jpg
-      title: Gita in Bondone 2025
-      text: "🏔 Anche questo semestre ci sarà la gita in montagna di AISF Trento!
-
-            🗓️ Domenica 25 maggio
-            📌 Monte Bondone - Cima Verde e Monte Cornetto
-            🕗 Ritrovo ore 7:45 in autostazione (dove partono i pullman extraurbani) per prendere il pullman delle 8:00.
-            🕟 Ritorno con il pullman delle 16:30 e rientro a Trento per le 17:35.
-
-            🎒 Occorrente:
-            - Acqua e pranzo al sacco
-            - k-way / poncho (in caso di possibili piogge)
-            - scarponi o scarpe da trekking
-
-            In base alle condizioni meteorologiche il giro potrà essere modificato oppure annullato.
-            Venite numerosi!"
-      linktxt: 
-      link: https://ai-sf.it/trento/downloads/liberatoria_bondone_maggio2025.pdf
-      # todo: "n"
-      date: "2025-05-25" # anno-mese-giorno
-
-    - image: bp_carusotto25.jpg
-      title: Beer & Physics 2025
-      text: "🍻 Per il primo Beer&Physics del 2025, avremo come relatore il prof. Iacopo Carusotto, Dirigente di Ricerca presso il Pitaevskii BEC Center di Trento, che ci parlerà di fluidi di luce.
-
-            🗓 Giovedì 10 aprile
-            🕒 Ore 20:00
-            📍 La Bookique
-
-            A presto!"
-      linktxt: 
-      # todo: "n"
-      date: "2025-04-10" # anno-mese-giorno
-
-    - image: git25.jpg
-      title: Corso Git 2025
-      text: "👩‍💻Nel corso di Git & GitHub offerto da AISF Trento, imparerai a scrivere, condividere e mantenere codice per collaborare in diretta con altri utenti
-
-              🗓 Gli appuntamenti sono:
-              🔸️ 2 aprile, 16:30 - 18:30, aula A209
-              🔸️ 8 aprile, 13:30 - 15:30, aula A109
-              🔸️ 14 aprile, 15:30 - 17:30, aula A209
-
-              👥️ Ingresso libero
-
-              Vi aspettiamo numerosi!"
-      linktxt: 
-      # todo: "n"
-      date: "2025-04-02" # anno-mese-giorno
-
-    - image: latex_adv25.jpg
-      title: Corso avanzato Latex 2025
-      text: "Anche quest'anno AISF Trento offre un breve corso avanzato di Latex!
-
-            💻 Si tratta di un'unica lezione in cui imparerai a sfruttare al meglio Latex per scrivere la tua tesi di laurea o altri documenti complessi.
-
-            🗓 Mercoledì 19 marzo
-            🕒 10:30 -12:30
-            📍 Aula A102, Povo1
-            👥️ Aperto a tutti, consigliato a studenti del terzo anno
-
-            Vi aspettiamo!"
-      linktxt: 
-      # todo: "n"
-      date: "2025-03-19" # anno-mese-giorno
-    - image: cena25.jpg
-      title: Cena del comitato 2025
-      text: "Anche per questo semestre, torna la cena del comitato AISF Trento! 🍕
-
-            🗓 Giovedì 20 marzo
-            🕒 ore 20.00
-            📍 Pizzium
-
-            ❗️Il costo della cena NON sarà a carico di AISF Trento"
-      linktxt: 
-      # todo: "n"
-      date: "2025-03-20" # anno-mese-giorno
-    - image: fisicaffe.jpg
-      title: 
-      text: "Today, a very special event called Tiqit is starting in Trento, and for the first time since Fisicaffè was born, we will wander the conference to make a special episode for the podcast - in english."
-      linktxt: TIQIT25 x Fisicaffè
-      # todo: "n"
-      date: "2025-03-01" # anno-mese-giorno
-    - image: tiqit25.jpg
-      title: Tiqit 2025
-      text: "The Trento-Innsbruck Quantum Information Tour is an event organised by AISF Trento (Local Committee of the Italian Association of Physics Students AISF) in collaboration with AISF: it will bring 40 enthusiastic students to visit some of the most advanced research facilities in Trento and Innsbruck and is conceived to showcase research mainly in the field of Quantum Information and Quantum Science."
-      linktxt: 
-      link: https://ai-sf.it/tiqit25/
-      # todo: "n"
-      date: "2025-02-16" # anno-mese-giorno
-    - image: nobel24.jpg
-      title: Nobel 2024
-      text: "In questa conferenza, il prof. Luca Tubiana dell'università di Trento e il prof. Morten Hjorn-Jensen dell'università di Oslo commenteranno la ricerca che sta dietro il Nobel per la Fisica di quest'anno.🏅
-
-            🗓 Lunedì 9 dicembre
-            🕠 Ore 17.30
-            📍 Aula A206, Povo 1
-
-            Vi aspettiamo!"
-      linktxt: 
-      # todo: "n"
-      date: "2024-12-09" # anno-mese-giorno
-    - image: B&P_nov24.jpg
-      title: Beer & Physics 2024
-      text: "🍻 Ecco il primo Beer & Physics di quest'anno!
-
-            ⚛️ L'appuntamento è con il prof. Nicolò Drago e il dottorando Lorenzo Pettinari, che ci parleranno del loro ultimo studio sulla quantizzazione e ci introdurranno al loro campo di ricerca: la Fisica Matematica.
-
-            🗓 20 novembre
-            🕖 ore 20:00
-            📍 La Bookique
-
-            Non mancate!"
-      linktxt: 
-      # todo: "n"
-      date: "2024-11-20" # anno-mese-giorno
-    - image: latex2425.jpg
-      title: Latex 2024-25
-      text: "Anche quest'anno il nostro comitato offre il corso di base di Latex!
-
-            🧑‍💻 Dalle relazioni di laboratorio alla tesi di laurea e gli articoli scientifici, Latex è il software di videoscrittura per eccellenza tra i fisici.
-
-            📚 In queste lezioni imparerai:
-            1. struttura e impostazione di un testo;
-            2. installazione locale e collaborazione;
-            3. ambienti matematici;
-            4. tabelle e figure;
-            5. nozioni utili per la stesura delle relazioni.
-
-            Su richiesta degli studenti, abbiamo spostato le date del corso, quindi gli incontri si terranno:
-            📍 a Mesiano, aula 2F,
-            🗓 ogni Mercoledì dal 13 novembre all'11 dicembre,
-            🕖 dalle 16.30 alle 18.30.
-            Vi aspettiamo numerosi!"
-      linktxt: 
-      # todo: "n"
-      date: "2024-11-13" # anno-mese-giorno
-    - image: gita.jpg
-      title: Gita in montagna
-      text: "🏞 Vuoi passare una giornata in compagnia e in mezzo alla natura?
-
-            🗓 Sabato 26 ottobre ci sarà la gita in montagna di AISF
-            🚍 Partiremo dall’autostazione di Trento col bus delle 7:45 per località Viote
-            🧭 Faremo un giro sul Monte Bondone: passeremo per Cima Verde ed eventualmente arriveremo fino al Cornetto
-            🏠 Il ritorno è previsto col bus delle 16:40
-            🌨 In caso di eventuali nevicate nei giorni precedenti il programma potrebbe cambiare
-            ✅️ Il percorso è adatto anche a escursionisti poco esperti
-
-            🎒 Occorrente:
-            • giacca e vestiti pesanti
-            • scarponi / scarpe da trekking
-            • acqua e pranzo al sacco
-
-            ❗️ Se vuoi partecipare, compila il modulo che trovi nel link in bio o scannerizza il QR code e inviaci il file a trento@ai-sf.it
-
-            Vi aspettiamo!"
-      linktxt: 
-      # todo: "n"
-      date: "2024-10-26" # anno-mese-giorno
-    - image: caccia.jpg
-      title: Caccia al tesoro
-      text: "📢 Nuovo evento per le matricole! 🏛 Sei iscritto al primo anno di Fisica? Vuoi esplorare gli spazi dove studierai e conoscere meglio i tuoi compagni di corso? 🧭 Il comitato locale dell'Associazione Italiana Studenti di Fisica (AISF) ha organizzato una caccia al tesoro a squadre! 🗓 L'appuntamento è Giovedì 26 settembre, alle 14.00, a Mesiano, nel cortile sul retro. 🔎 Seguendo gli indizi che abbiamo sparso per i dipartimenti, raggiungerete il luogo della premiazione, a Povo 0. 👥️ L'evento è gratuito e pensato appositamente per farvi familiarizzare con gli ambienti dell'università. Non è necessaria l'iscrizione. Vi aspettiamo!"
-      linktxt: 
-      # todo: "n"
-      date: "2024-09-26" # anno-mese-giorno
-    - image: dd.jpeg
-      title: Drink & Derive
-      text: "Siete tutti invitati al DRINK & DERIVE! 🍻Questo nuovo evento del nostro comitato locale che porta a Trento un modello già proposto in altri comitati di AISF, è una gara di derivate! <br>Vi aspettiamo: <br>🗓 mercoledì 29 maggio <br>🕘 alle 20.45 <br>📍 al Simposio, via Rosmini 19"
-      # todo: "n"
-      linktxt: 
-    - image: git.jpg
-      title: Corso Git & GitHub
-      text: "Nelle giornate di giovedì 2-9-16 maggio si terrà la prima edizione del corso Git & GitHub organizzato da AISF Trento. Il corso è aperto a tutti per la prima lezione, mentre è riservato agli iscritti AISF per la seconda e la terza."
-      # todo: "n"
-      linktxt: 
-      date: "2024-05-02" # anno-mese-giorno
-    - image: nuclear.jpg
-      title: Nuclear
-      text: "ELSA Trento e AISF Trento vi aspettano numerosi al seminario dal titolo “Energia nucleare. Arma o risorsa?”
-            <br>
-            📆 Mercoledì 8 maggio 2024
-            ⏱️ Dalle 15 alle 18
-            📍 Auditorium del Dipartimento di Lettere e Filosofia - Via Gar, 14 Trento 
-            <br>
-            🎙️ Interverranno:
-
-            - Prof. Manica | Diritto dell’ Energia, Facoltà di
-            Giurisprudenza di Trento
-            - Prof. Taioli | Dipartimento di Fisica di Trento, Ricercatore ECT*
-
-            - Prof. Pertile | Diritto Internazionale dei conflitti armati, Facoltà di Giurisprudenza di Trento
-            - Prof. Pederiva | Dipartimento di Fisica di Trento, Direttore TIFPA"
-      # todo: "n"
-      linktxt: 
-      date: "2024-05-08" # anno-mese-giorno
-    - image: donne.jpg
-      title: La scienza non ha genere
-      text: "La scienza non ha genere - tavola rotonda sul tema della donne nella fisica <br>
-            📆 Lunedì 6 maggio 2024
-            ⏱️ 20:30
-            📍 Sala conferenze Fondazione CARITRO - Via Calepina, 1 Trento "
-      # todo: "n"
-      linktxt: 
-      date: "2024-05-06" # anno-mese-giorno
-    - image: bp-guella.jpg
-      title: Beer & Physics 2024
-      text: "Torna il Beer & Physics! Per questa edizione vi aspettiamo in @bookique.trento per un interessante incontro sulla meteorologia e il cambiamento climatico, per buttare uno sguardo sulle possibili soluzioni del futuro. A parlarcene saranno la prof.ssa Bordoni, il prof. Tosi e il Prof. Guella, speaker per questa serata"
-      # todo: "n"
-      linktxt: 
-      date: "2024-04-10" # anno-mese-giorno
-    - image: latex_flyer_adv.png
-      title: Corso LaTeX avanzato
-      text: "Vi segnaliamo questa lezione, che rientra nel ciclo delle lezioni del corso di Latex, rivolta agli studenti del terzo anno (e non solo) per imparare a scrivere al meglio la tesi! Non perdetevelo!!"
-      linktxt: 
-      #link: https://docs.google.com/forms/d/e/1FAIpQLSe39JaM9SdMdzliLLokJSAG_PCV0dlVLKaXa4QU0KVFElOoXg/viewform?usp=sf_link
-      # todo: "n"
-      date: "2024-03-08" # anno-mese-giorno
-    - image: B&Pdec23.jpg
-      title: Beer & Physics 2023
-      text: "Giovedì 14 dicembre alle ore 20:00 siete tutti invitati in Bookique per incontrare il Prof. W.J. Weber e il PhD student V. Chiavegato all'evento 'L'universo dei buchi neri supermassivi'.<br> I nostri ospiti ci parleranno del loro lavoro di ricerca, per scoprire la fisica della gravitazione a bassa frequenza e le tecniche sperimentali più all'avanguardia, come il grande progetto LISA."
-      # todo: "n"
-      linktxt: 
-      date: "2023-12-14" # anno-mese-giorno
-    - image: tiqit24.jpeg
-      title: TIQIT 2024
-      text: "Calling all students who want to join this amazing opportunity to dive into the world of physics research by visiting two cutting edge institutions, the University of Trento and the University of Innsbruck. <br>By joining us, you will visit innovative laboratories and attend enthralling lessons about Bose-Einstein Condensation, Nanoscience, Quantum Optics and Quantum Information. More info in the link to the website down below."
-      linktxt: 
-      link: https://ai-sf.it/tiqit24/
-      # todo: "n"
-      date: "2024-02-18" # anno-mese-giorno
-    - image: nobel23.jpeg
-      title: Nobel 2023
-      text: "Mercoledì 6 dicembre alle 17:30 vi aspettiamo in Aula A105 (Povo) con il Prof. Ferrari e il Prof. Zanatta che ci spiegheranno i segreti della Fisica dell'Attosecondo, che ha fatto guadagnare il Nobel di quest'anno a P. Agostini, F. Krausz e A. L'Huillier."
-      linktxt: 
-      # todo: "n"
-      date: "2023-12-06" # anno-mese-giorno
-    - image: latex_flyer.png
-      title: Corso LaTeX
-      text: "Come da tradizione, anche quest'anno terremo l'utilissimo corso di LaTeX, che darà le basi per poter scrivere con questo fondamentale strumento per la nostra carriera di fisici... e non solo!<br><br> È possibile segnarsi al corso tramite il link sottostante."
-      linktxt: 
-      link: https://docs.google.com/forms/d/e/1FAIpQLSe39JaM9SdMdzliLLokJSAG_PCV0dlVLKaXa4QU0KVFElOoXg/viewform?usp=sf_link
-      # todo: "n"
-      date: "2023-11-08" # anno-mese-giorno
-    - image: unitn_students_day.png
-      title: UniTrento Students Day
-      text: "Ti sei mai chiesto quante sono le associazioni universitarie che operano a Trento?
-              Ti sei mai chiesto qual è l'elemento che le diversifica e ciò che fanno concretamente⁉ Con il contributo economico di Opera Universitaria, dell'Università di Trento e del Piano d'Ambito della Provincia Autonoma di Trento 'TAUT - Tavolo Associazioni Universitarie Trentine.'"
-      linktxt: 
-      link: https://www.instagram.com/p/Cxn6o4-LNKA/
-      # todo: "n"
-      date: "2023-09-30" # anno-mese-giorno
-    - image: analog_gravity.png
-      title: Modelli Analoghi di Gravità
-      text: "In questo incontro prenderemo spunto dal workshop all'ECT* sui modelli analoghi di gravità e la simulazione quantistica di problemi gravitazionali in sistemi ottici e fluidi quantistici, e spazieremo attraverso gli sviluppi più interessanti della ricerca contemporanea in gravità, cosmologia, astrofisica, fisica quantistica e fisica della materia condensata."
-      linktxt: 
-      link: https://www.ectstar.eu/
-      # todo: "n"
-      date: "2023-06-20" # anno-mese-giorno
-    - image: EHT_beer.png
-      title: Beer & Physics EHT
-      text: "La stessa sera del seminario sulla collaborazione EHT (06/06/2023) si terrà una chiacchierata nella piazzetta de La Bookique di Trento con speaker la prof.ssa Mariafelicita De Laurentis e moderatori il prof. Albino Perego e il prof. Massimiliano Rinaldi."
-      linktxt: 
-      # todo: "n"
-      date: "2023-06-06" # anno-mese-giorno
-    - image: EHT_event.jpeg
-      title: Seminario EHT
-      text: "Martedì 06/06 in aula A105 si terrà un seminario centrato sulla collaborazione EHT con speaker la prof.ssa Mariafelicita De Laurentis.
-            Il seminario si terrà in lingua inglese.
-            Potete registrarvi per prenotare un posto al seguente <a href='https://forms.gle/86ZcR862o3ryCRTL7'>link</a>."
-      linktxt: 
-      link: https://forms.gle/86ZcR862o3ryCRTL7
-      # todo: "n"
-      date: "2023-06-06" # anno-mese-giorno
-    - image: beer_phys.png
-      title: Beer & Physics 2023
-      text: "Torna il tanto atteso Beer & Physics!
-              Il prof. F. Dalfovo e il prof. S. Stringari con la ricercatrice A. Berti ci racconteranno dei condensati Bose-Einstein, in onore del prof. L. Pitaevskii."
-      linktxt: 
-      date: "2023-05-08" # anno-mese-giorno
-    - image: latex_avanzato.png
-      title: Corso Latex Avanzato
-      text: "Il nostro corso di LaTeX si concluderà con l'ultima lezione il venerdì 3 Marzo, alle 16:30.
-              Andremo a vedere argomenti più avanzati rispetto a quelli che abbiamo trattato fino ad ora.
-              Ricordiamo che chi è iscritto ad AISF può partecipare alla lezione in presenza.
-              Se volete seguire la lezione basta iscriversi al link nelle storie o in bio."
-      linktxt: 
-      link: https://ai-sf.it/trento/latex
-      date: "2023-03-03" # anno-mese-giorno
-    - image: tiqit_loc.png
-      title: Tiqit 2023
-      text: " TIQIT, the Trento-Innbsruck Quantum Information Tour, is finally back. <br>
-              This year it will take place from February 27th to March 2nd.
-              There will be talks and visits to laboratories."
-      linktxt: 
-      link: https://ai-sf.it/tiqit23
-      date: "2023-02-27" # anno-mese-giorno
-    - image: beer_phys_dec.png
-      title: Beer & Physics 2022
-      text: "È tornato il Beer & Physics!<br>
-              Il prof. G. Lattanzi e il prof. R. Potestio ci racconteranno di approcci computazionali alla biofisica e alla materia soffice."
-      linktxt: 
-      link: https://www.youtube.com/watch?v=dQw4w9WgXcQ
-    - image: nobel22.png
-      title: Nobel 2022
-      text: "Dopo il grande successo dell'ultimo Beer & Physics, i proff. Valter Moretti e Lorenzo Pavesi tornano per raccontarci i premi Nobel per la fisica 2022."
-      linktxt: 
-
-
+      - image: gara_integrali_2026.jpeg
+        title: Visita al Museo Franco Rasetti
+        text: "Un torneo a premi per squadre di 3/4 persone, gli integrali sono ad una variabile e definiti.  A seguire si terrà la tombolata natalizia a premi, ci sarà una cartella omaggio per chi verrà con un maglione  o un indumento natalizio, per tutti i partecipanti è offerto un piccolo banchetto per festeggiare la fine delle lezioni.
+          📆 18 dicembre
+          ⏰ 15:30
+          📍 Aula A"
+        linktxt:
+        # todo: "n"
+        date: "2026-12-18"
+      - image: pozzuolo_2026.jpg
+        title: Visita al Museo Franco Rasetti
+        text: "In collaborazione con l'associazione Franco Rasetti, è possibile visitare il museo dedicato al fisico umbro Franco Rasetti.
+          Fisico italiano, membro del celebre gruppo di via Panisperna, e successivamente pioniere della
+          fisica canadese, ha dato un importante contributo alla fisica nucleare e atomica.
+          Nato a Pozzuolo Umbro, vicino a Castiglione del Lago, è una delle figure di più grande spicco per
+          la storia scientifica dell'Umbria.
+          👥 Pres. Monellini
+          📆 21 novembre
+          ⏰ 15:00
+          📍 Pozzuolo Umbro (Castiglione del Lago)"
+        linktxt:
+        # todo: "n"
+        date: "2026-11-21"
+      - image: pranzo_con_fisica_V_2026.jpg
+        title: A pranzo con la Fisica
+        text: "Ritorno l'evento che permette di trascorrere il pranzo insieme. Da questo anno cambiano le tematiche, da biografie di scienziati a temi più divulgativi legati alla fisica in senso ampio.
+          La comunità studentesca è invitata ad assistere a delle presentazioni su dei temi scientifici scelti da studenti durante l'orario del pranzo.
+          👥 Matilde Costarelli, Andrea Duca, Ettore Maury & Claudio Faina & Francesco Magnini
+          I tre incontri si terranno:
+          📍 a Dip, aula B
+          📆 11-18-25 novembre
+          ⏰ 12:45-13:30"
+        linktxt:
+        # todo: "n"
+        date: "2026-11-11"
+      - image: corso_latex_2026.jpg
+        title: Latexando, corso introduttivo al linguaggio Latex
+        text: "Riproposto il corso di introduzione al linguaggio Latex tenuto da studenti per studenti, per imparare le basi di un linguaggio che ormai è parte integrante della vita di chiunque.
+          👥 Matteo Nanni & Andrea Duca
+          🗓 tre incontri ogni martedì 3-10-17 novembre
+          🕒 dalle 14:00 alle 15:00
+          📍 Aula E"
+        linktxt:
+        # todo: "n"
+        date: "2026-11-03"
+
+      - image: incontraisf_2026.jpg
+        title: IncontrAISF
+        text: "Evento introduttivo per matricole e non, il cui scopo è far entrare in contatto i curiosi con LC e dare una preview delle attività previste durante l'anno. A seguire ci sarà un momento ludico con giochi da tavolo per far socializzare i partecipanti.
+          🗓 21 ottobre
+          🕒 dalle 15:30
+          📍 Laboratorio I"
+        linktxt:
+        # todo: "n"
+        date: "2026-10-21"
+
+      - image: giochi_tavolo_estate_2026.jpg
+        title: Giochi da tavola Scientifici
+        text: "Come evento di fine anno associativo organizziamo un pomeriggio con giochi da tavolo al cui seguito si terrà la riunione di fine anno associativo in cui verrà discusso il tema del nuovo presidente e discusse le modifiche al regolamento.
+          🗓 5 giugno
+          📍 Laboratorio I"
+        linktxt:
+        # todo: "n"
+        date: "2026-06-03"
+
+      - image: anzivino_particelle_2026.jpg
+        title: Rilevare l'invisibile
+        text: "Per il ciclo caffè scientifici, la professoressa Anzivino ci racconterà la storia della ricerca nel mondo delle particelle, e la ricerca che sta dietro ad essa.
+          Con un punto di vista personale e con un focus sui gruppi di ricerca interni al dipartimento.
+          👥 Prof. G. Anzivino
+          🗓 12 Maggio
+          🕒 Dalle 14:00
+          📍 Aula B"
+        linktxt:
+        # todo: "n"
+        date: "2026-05-12"
+
+      - image: einstein_telescope_2026.jpeg
+        title: Einstein Telescope dalle onde gravitazionali ai confini del cosmo
+        text: "Per il ciclo caffè scientifici, con l'aiuto del professore M. Punturo indagheremo le origini e il futuro dell'Einstein Telescope, un progetto europeo che potrebbe cambiare le sorti della ricerca in Italia.
+          👥 Con il dott. Michele Punturo
+          🗓 Martedì 27 aprile
+          🕒 ore 15:30
+          📍 Aula A"
+        linktxt:
+        # todo: "n"
+        date: "2026-04-27"
+
+      - image: frascati_2026.jpeg
+        title: Visita ai laboratori nazionali di Frascati
+        text: "Visita guidata presso i laboratori nazionali INFN di Frascati, a seguire pranzeremo tutti assieme al parco del lago di Albano.
+          🗓 Martedì 11 marzo
+          🕒 ore 10:00
+          📍 INFN Frascati"
+        linktxt:
+        # todo: "n"
+        date: "2026-03-11"
+
+      - image: giochi_tavolo_2026.jpeg
+        title: Giochi scientifici da Tavolo
+        text: "Un pomeriggio per rilassarsi dopo la dura sessione.
+          Con snack, giochi da tavolo a tema scientifico, che tu sappia già giocare o vieni per imparare ti aspettiamo.
+          🗓 27 febbraio
+          🕒 dalle 14:00
+          📍 Laboratorio I"
+        linktxt:
+        # todo: "n"
+        date: "2026-02-27"
+
+      - image: gara_integrali_2025.jpeg
+        title: Gara di integrali
+        text: "Chiudiamo l'anno di eventi di AISF Perugia con la classica gara di integrali, un appuntamento che è diventato ormai tradizione e alla fine del quale si terrà una breve rinfresco, per chiudere in maniera spensierata questo primo semestre di attività.
+          🗓 19 dicembre
+          🕒 dalle 16:30
+          📍 Aula C"
+        linktxt:
+        # todo: "n"
+        date: "2025-12-19"
+
+      - image: intervista_doppia_rossi_duranti_2025.jpeg
+        title: Intervista doppia, Rossi&Duranti
+        text: "Andremo ad indagare il mondo che sta dietro al lavoro di due grandi esperimenti. Interrogando i due nostri professori di Laboratorio sulla loro vita accademica, da ricercatori e da studenti.
+          👥 Alessandro Rossi & Matteo Duranti
+          🗓 11 dicembre
+          🕒 dalle 16:30
+          📍 aula A"
+        linktxt:
+        # todo: "n"
+        date: "2025-12-11"
+
+      - image: corso_latex_2025.jpeg
+        title: Latexando, corso introduttivo al linguaggio Latex
+        text: "Corso di introduzione al linguaggio Latex tenuto da studenti per studenti, per imparare le basi di un linguaggio che ormai è parte integrante della vita dei fisici e delle fisiche e aspiranti tali.
+          👥 Matteo Nanni & Lorenzo Spera & Andrea Duca
+          🗓 3 incontri 28/11 e 05-12/12
+          🕑 dalle 14:00
+          📍 Aula C"
+        linktxt:
+        # todo: "n"
+        date: "2025-11-28"
+
+      - image: pranzo_con_fisica_IV_2025.jpg
+        title: Pranzo con la Fisica
+        text: "Un ciclo di seminari tenuto da studenti riguardanti la vita di illustri/e scienziati/e e temi di
+          interesse generale nell’ambito scientifico. Ogni martedì si condividerà la pausa pranzo insieme per cercare di saperne un po' di più sui grandi nomi e sugli eventi che hanno fatto la storia della scienza.
+          👥 Andrea Duca, Lorenzo Simeone, Caterina Giansanti & Matilde Costarelli, Alina Sirbu
+          🗓 quattro incontri Domenica 4-11-18-25 novembre
+          🕑 dalle 12:45
+          📍 aula A"
+        linktxt:
+        # todo: "n"
+        date: "2025-11-04"
+
+      - image: intervista_doppia_pacetti_fano_2025.jpg
+        title: Intervista doppia, Pacetti&Fanò
+        text: "Se avete passato innumerevoli ore a discutere coi vostri amici su cosa sia meglio: se la fisica sperimentale o quella teorica, sia che amiate smanettare con un oscilloscopio oppure siete innamorati della lagrangiana, questo è l'evento che fa per voi. Due professori, due ricercatori, due fisici ci guideranno nella scoperta delle due facce della Fisica, mostrando come queste si parlino e, delle volte, si scontrino. Lo faranno con le nostre domande, così da poter sbirciare un pò nel dietro le quinte di quella che è la vita da fisico, sperimentale o teorico che sia. Perché alla base della ricerca, fatta con penna o nei laboratori, ci sono prima di tutto le persone.
+          👥 Simone Pacetti, Livio Fanò
+          🗓 Giovedì 23 maggio
+          🕑 Ore 14:30
+          📍 Aula A"
+        linktxt:
+        # todo: "n"
+        date: "2025-05-23"
+
+      - image: pranzo_con_fisica_III_2025.jpg
+        title: Pranzo con la Fisica
+        text: "Un ciclo di seminari tenuto da studenti riguardanti la vita di illustri scienziati. Ogni martedì si condividerà la pausa pranzo insieme per cercare di saperne un pò di più sui grandi nomi che hanno fatto la storia della scienza.
+          👥 Maria Rita Grossud & Leonardo Rossetti, Laura Francesca Iacob, Lorenzo Qoku, Tiziano Marco Mercuri, Gioele Mencaroni, Alexander Bertellini & Jacopo Tanganelli, Matilde di Mario & Alina Sirbu
+          🗓 29 Aprile, 6-13-20-27 Maggio, 3-10 Giugno
+          🕒 dalle 13.00
+          📍 aula A"
+        linktxt:
+        # todo: "n"
+        date: "2025-04-29"
+
+      - image: gara_integrali_2024.png
+        title: Gara di integrali e tombolata di Natale
+        text: "Chiudiamo l'anno di eventi di AISF Perugia con la classica gara di integrali, un appuntamento che è diventato ormai tradizione e alla fine del quale si terrà una breve tombolata, per chiudere in maniera spensierata questo primo semestre di attività.
+          🗓 20 dicembre
+          🕒 dalle 14.30
+          📍 aula A"
+        linktxt:
+        # todo: "n"
+        date: "2024-12-20"
+
+      - image: pranzo_con_fisica_II_2024.jpg
+        title: Pranzo con la Fisica
+        text: "Dopo il successo dell’anno scorso torna “A pranzo con la fisica”, un ciclo di seminari tenuto da studenti per gli studenti, un modo nuovo e interessante di passare la pausa pranzo ascoltando il racconto della vita di un fisic*, matematic* o scienziat* in generale divenuto celebre per i suoi lavori. Quest’anno vengono raddoppiati gli appuntamenti estendendo l’iniziativa a tutto l’anno accademico, basta armarsi di pranzo a sacco e tanta voglia di ascoltare per dare un significato diverso ai pranzi in università.
+          👥 Francesco Marzocco, Alina Baciu & Cecilia Castellani, Andrea Duca & Emanuele Pulido, Enrico Duca & Lorenzo Spera, Tiziano Mercuri & Gioele Mencaroni, Alessandra Valenti, Andrea Bruno, Sara Pieri
+          🗓 31 ottobre, 7-14-21-28 novembre, 5-12-19 dicembre
+          🕒 dalle 13:30 alle 14:30
+          📍 aula A"
+        linktxt:
+        # todo: "n"
+        date: "2024-10-31"
+
+      - image: incontraisf_2024.jpg
+        title: IncontrAISF
+        text: "Troppo spesso l'opportunità di entrare a far parte di una realtà così interessante e bella come AISF non viene notata dagli studenti che hanno appena iniziato il proprio percorso universitario, sopratutto perché non si sa davvero cos'è AISF e chi sono le persone dietro il comitato locale. Allora abbiamo deciso di andare noi membri storici da loro, a mostrarli tutte le esperienze fatte e le persone incontrate negli anni dal momento in cui ci siamo iscritti per la prima volta. Un momento che, oltre a mostrare le attività passate e gli eventi futuri, vuole essere sopratutto un'occasione per conoscersi e passare del tempo insieme.
+          🗓 16 ottobre
+          🕒 dalle 14:30
+          📍 aula A"
+        linktxt:
+        # todo: "n"
+        date: "2024-10-16"
+
+      - image: cambiamenti_climatici_2024.jpg
+        title: La fisica dei cambiamenti climatici
+        text: "Seminario sulla fisica dell'atmosfera e sui cambiamenti climatici tenuto da una professoressa e uno studente dottorando che si occupano di questo settore
+          👥 Luca Gammaitoni, Paolina Cerlini, Lorenzo Silvestri, Miriam Saraceni
+          🗓 13 maggio
+          🕒 dalle 17:30
+          📍 aula A"
+        linktxt:
+        # todo: "n"
+        date: "2024-05-13"
+
+      - image: pranzo_con_fisica_I_2024.jpg
+        title: Pranzo con la Fisica
+        text: "Si terranno sette incontri dalle 13.15 alle 13.45 in cui uno o più studenti esporranno una presentazione sulla vita e sulle più importanti scoperte di uno scienziato a scopo divulgativo. Le date saranno 09/04, 16/04, 23/04, 30/04, 07/05, 14,05, 21/05. Esporremo una sola locandina che vale per tutti gli incontri.
+          👥 Francesco Marzocco, Riccardo Pezzetta, Filippo Bocciarelli, Maria Rita Grossud & Francesco Vangi, Enrico Duca & Lorenzo Spera, Alina Baciu & Cecilia Castellani, Leonardo Rossetti & Matteo Nanni
+          🗓 9-16-23-30 ottobre, 7-14-21 maggio
+          🕒 dalle 13:15 alle 13:45
+          📍 aula A"
+        linktxt:
+        # todo: "n"
+        date: "2024-04-09"
+
+      - image: gara_integrali_2023.jpg
+        title: Gara di integrali e tombolata natalizia
+        text: "L'evento consiste in una gara di integrali a squadre con un premio per la squadra vincitrice.
+          🗓 20 dicembre
+          🕒 dalle 14:30
+          📍 aula C"
+        linktxt:
+        # todo: "n"
+        date: "2023-12-20"
+
+      - image: ph_day_2023.JPG
+        title: Ph Day
+        text: "Incontro con tre dottorandi del dipartimento di Perugia che parleranno del loro ambito di ricerca
+          👥 Elisa Grilli, Marta Cocco, Paolo Cristarella Orestano
+          🗓 24 novembre
+          🕒 dalle 15:00
+          📍 aula A"
+        linktxt:
+        # todo: "n"
+        date: "2023-11-24"
+
+      - image: corso_latex_2023.jpeg
+        title: Latexando, corso di introduzione al latex
+        text: "Corso introduttivo di Latex tenuto dagli studenti e assistenza in presenza
+          👥 Matteo Nanni, Lorenzo Spera
+          🗓 10-17 novembre, 1 dicembre
+          🕒 dalle 14:30
+          📍 aula A"
+        linktxt:
+        # todo: "n"
+        date: "2023-11-10"
+
+      - image: cambiamenti_climatici_2023.png
+        title: Caffè scientifico sul clima
+        text: "L'evento è un caffè scientifico con un esperto che lavora in ambito di ricerca sulla fisica del clima e in particolare sulle perturbazioni che parlerà del suo lavoro e sarà disponibile per rispondere a domande sull'argomento da parte degli studenti.
+          👥 Lorenzo Silvestri
+          🗓 3 novembre
+          🕒 dalle 14:30
+          📍 aula A"
+        linktxt:
+        # todo: "n"
+        date: "2023-11-03"
+
+      - image: cambiamenti_climatici_2023.png
+        title: La fisica del clima e dei cambiamenti climatici
+        text: "Seminario a tema fisica del clima e cambiamenti climatici, tenuto da Lorenzo Silvestri, ricercatore presso il dipartimento di Ingegneria dell'università degli studi di Perugia, in collaborazione con il dipartimento di Fisica.
+          👥 Lorenzo Silvestri, Miriam Saraceni, Paolina Cerlini
+          🗓 28 aprile
+          🕒 dalle 15:00
+          📍 aula B"
+        linktxt:
+        # todo: "n"
+        date: "2023-04-28"
+
+      - image: gara_integrali_2022.png
+        title: Gara di integrali e tombolata
+        text: "LC Perugia propone un pomeriggio in compagnia per salutarsi in vista delle feste natalizie: a una gara di integrali a squadre, seguirà una tombolata informale, con piccoli premi simbolici.
+          🗓 22 dicembre
+          🕒 dalle 15:00
+          📍 aula B"
+        linktxt:
+        # todo: "n"
+        date: "2022-12-22"
+
+      - image: ph_day_2022.jpg
+        title: Merenda Scientifica
+        text: "L'evento vedrà protagonisti alcuni dottorandi dell'università di Perugia in veste di speakers. Ciascuno dei dottorandi proviene da un diverso percorso di laurea magistrale, per cui gli invitati illustreranno in primo luogo il loro percorso accademico e quindi le attività  di ricerca alle quali hanno potuto accedere per il PhD. A questi talks seguiranno domande e risposte e quindi un rinfresco finale.
+          👥 Luca Bertini, Gabriele Martelli e Claudio Brugnoni
+	  🗓 18 novembre
+          🕒 dalle 15:00
+          📍 aula B"
+        linktxt:
+        # todo: "n"
+        date: "2022-11-18"

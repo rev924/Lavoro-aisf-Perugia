@@ -1,10 +1,10 @@
 ---
 layout: page
-title: Corso Git
+title: A pranzo con la Fisica
 ---
 
 
-{% for section in site.data.git.sezioni %}
+{% for section in site.data.pranzo_fisica.sezioni %}
 <div class="section">
   <div class="row">
     <div class="col s12">
@@ -22,7 +22,7 @@ title: Corso Git
           <div class="col l{{width}} s12 right-align">
             {% for file in download.urls %}
 
-            <a class="my-chip custom2 white-text" href="{{site.url}}/downloads/git/{{file.url}}" target="_blank"
+            <a class="my-chip custom2 white-text" href="{{site.url}}/downloads/pranzo_fisica/{{file.url}}" target="_blank"
               style="display: inline-flex; align-items: center; margin:5px 0px;">
               <i class="material-icons" style="margin-right: 0.2em; font-size: 12pt">file_download</i>
               {{file.nome}}

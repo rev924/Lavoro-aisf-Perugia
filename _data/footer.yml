@@ -4,23 +4,23 @@ descr: Comitato Nazionale dell'International Association of Physics Students (IA
 contact:
   - name: Presidente
     icon: email.png
-    mail: michele.tognoni@ai-sf.it
+    mail: andrea.duca@ai-sf.it
   - name: Comitato Locale
     icon: email.png
-    mail: trento@ai-sf.it
+    mail: perugia@ai-sf.it
 
 connect:
   # - name: Facebook
   #   url: https://www.facebook.com/AisfTrento/
 #  - name: Twitter
 #    url: https://twitter.com/aisf_fisica
-  - name: "@aisftrento"
+  - name: "@aisfperugia"
     icon: ig-logo-white.png
-    url: https://instagram.com/aisftrento?igshid=ZDdkNTZiNTM=
-  - name: AISF Trento
+    url: https://www.instagram.com/aisf_perugia/
+  - name: AISF Perugia
     icon: telegram.png
-    url: https://t.me/+7_3hJCjhOwo5Y2Y0
+    url: https://chat.whatsapp.com/GgxWvvaXXfjGWZsFVvdGFW?s=cl&p=a&iam=2
 
 creator:
-  - name: Giacomo Fontanive
+  - name: Giacomo Fontanive & Andrea Duca
     url: https://github.com/giacomofonta

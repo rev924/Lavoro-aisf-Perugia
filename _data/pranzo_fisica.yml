@@ -1,0 +1,202 @@
+sezioni:
+  - titolo: "Pranzo con la Fisica - Autunno 2026"
+    testo: "Ciclo di seminari divulgativi tenuti da studenti per studenti durante la pausa pranzo (Novembre 2026)."
+    downloads:
+      - testo: "13/11 - Franco Rasetti: Il coraggio del no (Matilde Costarelli)"
+        urls:
+          - nome: "Presentazione"
+            url: "rasetti.pdf"
+          - nome: "Testo"
+            url: "pranzo_2026_11_13_testo.pdf"
+      - testo: "20/11 - L'IAPS e l'Ungheria: Come la fisica ha abbattuto la cortina di ferro (Andrea Duca)"
+        urls:
+          - nome: "Presentazione"
+            url: "pranzo_2026_11_20.pdf"
+          - nome: "Testo"
+            url: "pranzo_2026_11_20_testo.pdf"
+      - testo: "27/11 - A pranzo con la fibra: La rivoluzione del XXI secolo (C. Faina, E. Maury, F. Magnino)"
+        urls:
+          - nome: "Presentazione"
+            url: "fibra.pdf"
+          - nome: "Testo"
+            url: "speech_fibra.pdf"
+
+  - titolo: "Pranzo con la Fisica - Autunno 2025"
+    testo: "Presentazioni sulla vita di illustri scienziati e temi di interesse generale (Novembre 2025)."
+    downloads:
+      - testo: "04/11 - Il premio Nobel: storia, storie e curiosità (Andrea Duca)"
+        urls:
+          - nome: "Presentazione"
+            url: "pranzo_2025_11_04.pdf"
+          - nome: "Testo"
+            url: "pranzo_2025_11_04_testo.pdf"
+      - testo: "11/11 - Andrej Gejm (Lorenzo Simeone)"
+        urls:
+          - nome: "Presentazione"
+            url: "pranzo_2025_11_11.pdf"
+          - nome: "Testo"
+            url: "pranzo_2025_11_11_testo.pdf"
+      - testo: "18/11 - John Horton Conway (Caterina Giansanti, Matilde Costarelli)"
+        urls:
+          - nome: "Presentazione"
+            url: "conway.pdf"
+          - nome: "Testo"
+            url: "speech_conway.pdf"
+      - testo: "25/11 - Lise Meitner (Alina Sirbu)"
+        urls:
+          - nome: "Presentazione"
+            url: "pranzo_2025_11_25.pdf"
+          - nome: "Testo"
+            url: "pranzo_2025_11_25_testo.pdf"
+
+  - titolo: "Pranzo con la Fisica - Primavera 2025"
+    testo: "Ciclo di seminari sulla vita e la storia di illustri scienziati e scienziate (Aprile - Giugno 2025)."
+    downloads:
+      - testo: "29/04 - Nikola Tesla (Maria Rita Grossud, Leonardo Rossetti)"
+        urls:
+          - nome: "Presentazione"
+            url: "pranzo_2025_04_29.pdf"
+          - nome: "Testo"
+            url: "pranzo_2025_04_29_testo.pdf"
+      - testo: "06/05 - Vera Rubin (Laura Francesca Iacob)"
+        urls:
+          - nome: "Presentazione"
+            url: "rubin.pdf"
+          - nome: "Testo"
+            url: "speech_rubin.pdf"
+      - testo: "13/05 - Ernst Mach (Lorenzo Qoku)"
+        urls:
+          - nome: "Presentazione"
+            url: "pranzo_2025_05_13.pdf"
+          - nome: "Testo"
+            url: "pranzo_2025_05_13_testo.pdf"
+      - testo: "20/05 - Giandomenico Cassini (Tiziano Mercuri)"
+        urls:
+          - nome: "Presentazione"
+            url: "pranzo_2025_05_20.pdf"
+          - nome: "Testo"
+            url: "pranzo_2025_05_20_testo.pdf"
+      - testo: "27/05 - Freeman Dyson (Gioele Mencaroni)"
+        urls:
+          - nome: "Presentazione"
+            url: "dyson.pdf"
+          - nome: "Testo"
+            url: "speech_dyson.pdf"
+      - testo: "03/06 - John Von Neumann (Alexander Bertellini, Jacopo Tanganelli)"
+        urls:
+          - nome: "Presentazione"
+            url: "von_neumann.pdf"
+          - nome: "Testo"
+            url: "pranzo_2025_06_03_testo.pdf"
+      - testo: "10/06 - Archimede (Matilde di Mario, Alina Sirbu)"
+        urls:
+          - nome: "Presentazione"
+            url: "pranzo_2025_06_10.pdf"
+          - nome: "Testo"
+            url: "pranzo_2025_06_10_testo.pdf"
+
+  - titolo: "Pranzo con la Fisica - Autunno 2024"
+    testo: "Ciclo di seminari sulla vita e la storia di illustri scienziati e scienziate (Ottobre - Dicembre 2024)."
+    downloads:
+      - testo: "31/10 - S. Chandrasekhar (Francesco Marzocco)"
+        urls:
+          - nome: "Presentazione"
+            url: "chandrasekhar.pdf"
+          - nome: "Testo"
+            url: "speech_chandrasekhar.pdf"
+      - testo: "07/11 - Marie Curie (Alina Baciu, Cecilia Castellani)"
+        urls:
+          - nome: "Presentazione"
+            url: "pranzo_2024_11_07.pdf"
+          - nome: "Testo"
+            url: "pranzo_2024_11_07_testo.pdf"
+      - testo: "14/11 - Galileo Galilei (Andrea Duca, Emanuele Pulido)"
+        urls:
+          - nome: "Presentazione"
+            url: "pranzo_2024_11_14.pdf"
+          - nome: "Testo"
+            url: "speech_galileo.pdf"
+      - testo: "21/11 - Richard Feynman (Enrico Duca, Lorenzo Spera)"
+        urls:
+          - nome: "Presentazione"
+            url: "feynman.pdf"
+          - nome: "Testo"
+            url: "pranzo_2024_11_21_testo.pdf"
+      - testo: "28/11 - Giovanni Keplero (Tiziano Mercuri, Gioele Mencaroni)"
+        urls:
+          - nome: "Presentazione"
+            url: "keplero.pdf"
+          - nome: "Testo"
+            url: "pranzo_2024_11_28_testo.pdf"
+      - testo: "05/12 - Margherita Hack (Alessandra Valenti)"
+        urls:
+          - nome: "Presentazione"
+            url: "pranzo_2024_12_05.pdf"
+          - nome: "Testo"
+            url: "pranzo_2024_12_05_testo.pdf"
+      - testo: "12/12 - Enrico Fermi (Andrea Bruno)"
+        urls:
+          - nome: "Presentazione"
+            url: "pranzo_2024_12_12.pdf"
+          - nome: "Testo"
+            url: "pranzo_2024_12_12_testo.pdf"
+      - testo: "19/12 - Mandelbrot e i frattali (Sara Pieri)"
+        urls:
+          - nome: "Presentazione"
+            url: "mandelbrot.pdf"
+          - nome: "Testo"
+            url: "speech_mandelbrot.pdf"
+
+  - titolo: "Pranzo con la Fisica - Primavera 2024"
+    testo: "Prima edizione: conoscere la vita e la storia di illustri scienziati (Aprile - Maggio 2024)."
+    downloads:
+      - testo: "09/04 - Ettore Majorana (Francesco Marzocco)"
+        urls:
+          - nome: "Presentazione"
+            url: "majorana.pdf"
+          - nome: "Testo"
+            url: "speech_majorana.pdf"
+      - testo: "16/04 - Paul Dirac (Riccardo Pezzetta, Andrea Bruno)"
+        urls:
+          - nome: "Presentazione"
+            url: "dirac.pdf"
+          - nome: "Testo"
+            url: "pranzo_2024_04_16_testo.pdf"
+      - testo: "23/04 - Gottfried W. Leibniz (Filippo Bocciarelli)"
+        urls:
+          - nome: "Presentazione"
+            url: "pranzo_2024_04_23.pdf"
+          - nome: "Testo"
+            url: "pranzo_2024_04_23_testo.pdf"
+      - testo: "30/04 - Jianxiong Wu (Maria Rita Grossud, Francesco Vangi)"
+        urls:
+          - nome: "Presentazione"
+            url: "pranzo_2024_04_30.pdf"
+          - nome: "Testo"
+            url: "pranzo_2024_04_30_testo.pdf"
+      - testo: "07/05 - Carlo Rubbia, van d. Meer (Enrico Duca, Lorenzo Spera)"
+        urls:
+          - nome: "Presentazione"
+            url: "rubbia.pdf"
+          - nome: "Testo"
+            url: "speech_rubbia.pdf"
+      - testo: "14/05 - Lev D. Landau (Alina Baciu, Cecilia Castellani)"
+        urls:
+          - nome: "Presentazione"
+            url: "pranzo_2024_05_14.pdf"
+          - nome: "Testo"
+            url: "pranzo_2024_05_14_testo.pdf"
+      - testo: "21/05 - Ludwig Boltzmann (Leonardo Rossetti, Matteo Nanni)"
+        urls:
+          - nome: "Presentazione"
+            url: "pranzo_2024_05_21.pdf"
+          - nome: "Testo"
+            url: "pranzo_2024_05_21_testo.pdf"
+
+  - titolo: "Materiale aggiuntivo e approfondimenti"
+    testo: "Qui potete trovare le locandine ufficiali e ulteriori riferimenti bibliografici degli incontri."
+    downloads:
+      - testo: "Locandina ciclo Autunno 2026"
+        urls:
+          - nome: "Download"
+            url: "pranzo_con_fisica_V_2026.jpg"
